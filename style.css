@@ -1,0 +1,39 @@
+
+@font-face {
+    font-family: Login ;
+    src: url(Font/ScienceGothic-VariableFont_CTRS\,slnt\,wdth\,wght.ttf);
+}
+
+
+h1{
+font-family: Login ;
+    color: rgb(253, 253, 253);
+    text-align: center;
+
+letter-spacing: 5px;
+background-color: black;
+font-style: italic;
+font-weight: 800;
+}
+
+ input:hover{
+    color: rgb(252, 250, 247);
+    background-color:rgb(1, 1, 224);
+}
+
+p{
+    color: rgb(1, 1, 224);
+}
+::placeholder{
+    color: black;
+}
+button:active{
+    color: rgb(252, 250, 247);
+    background-color: black;
+}
+p{
+    text-decoration-line: underline;
+}
+body{
+    background-color: deepskyblue;
+}
